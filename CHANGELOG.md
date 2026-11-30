@@ -1,5 +1,9 @@
 # UXCam iOS SwiftUI framework
 
+> **CocoaPods:** UXCamSwiftUI is no longer published to CocoaPods. 3.12.0 is the
+> last pod version, and later releases are available only through Swift Package
+> Manager. Releases after 3.12.0 also require iOS 15.0 or later. See
+> [MIGRATION.md](MIGRATION.md#migrating-from-cocoapods).
 
 ## Release Notes ##
 
