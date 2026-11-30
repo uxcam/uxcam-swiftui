@@ -1,4 +1,4 @@
-// swift-tools-version:5.3
+// swift-tools-version:5.5
 import PackageDescription
 
 let version = "3.12.0"
@@ -11,7 +11,7 @@ let package = Package(
     
     platforms: 
     [
-        .iOS(.v13)
+        .iOS(.v15)
     ],
     
     products: 
