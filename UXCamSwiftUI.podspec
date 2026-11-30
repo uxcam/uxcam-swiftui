@@ -14,7 +14,7 @@ Pod::Spec.new do |s|
   s.social_media_url = "https://www.twitter.com/uxcam"
   s.documentation_url = 'https://developer.uxcam.com/docs/swiftui-ios'
 
-  s.platform = :ios, 13.0
+  s.platform = :ios, 15.0
 
   # UXCam 1.10.0 is already published on CocoaPods with this immutable source.
   # Release staging switches future versions to the new Release asset URL.
