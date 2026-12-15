@@ -9,6 +9,7 @@
 
 Version   | Changes
 ---------- | ----------
+3.13.1  | Updated iOS SDK version to 3.13.1
 3.12.0  | Updated iOS SDK version to 3.12.0
 3.11.2  | Updated iOS SDK version to 3.11.2
 3.11.1  | Updated iOS SDK version to 3.11.1. Fixed App Store rejection (ITMS-90685, ITMS-90206) of Swift Package Manager apps using 3.10.0–3.11.0, caused by a stub UXCam.framework nested inside UXCamSwiftUI.framework
