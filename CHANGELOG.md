@@ -9,6 +9,7 @@
 
 Version   | Changes
 ---------- | ----------
+3.13.2  | Updated iOS SDK version to 3.13.2
 3.13.1  | Updated iOS SDK version to 3.13.1
 3.12.0  | Updated iOS SDK version to 3.12.0
 3.11.2  | Updated iOS SDK version to 3.11.2

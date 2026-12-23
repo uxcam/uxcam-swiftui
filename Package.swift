@@ -1,8 +1,8 @@
 // swift-tools-version:5.5
 import PackageDescription
 
-let version = "3.13.1"
-let checksum = "ceba1f9fbaf1b6236672603fab3bc5b7cf86bbd737a9b90f31c88a175a6dec79"
+let version = "3.13.2"
+let checksum = "f8d7ab7ca6b5758cbf6a9e78e1d3749748462a5f8f8f731b281ec04fcfa74001"
 let repoName = "uxcam-swiftui"
 
 let package = Package(
@@ -24,7 +24,7 @@ let package = Package(
 	
 	dependencies:
 	[
-		.package(name: "UXCam", url: "https://github.com/uxcam/uxcam-ios", .exact("3.13.1")),
+		.package(name: "UXCam", url: "https://github.com/uxcam/uxcam-ios", .exact("3.13.2")),
 	],
 	
     targets: 
